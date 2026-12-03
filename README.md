@@ -34,7 +34,7 @@ The application is being developed with a focus on:
 
 ### 1. Application Foundation
 - Established the Flutter application structure.
-- Built the initial dashboard and navigation.
+- Built the dashboard and navigation system.
 - Created a reusable design system and UI components.
 
 ### 2. Database Foundation
@@ -50,17 +50,31 @@ The application is being developed with a focus on:
 - Connected dashboard financial summaries to database records.
 - Added repository and service layers to separate financial logic from the UI.
 
-### 4. Testing and Verification
-- Created automated database and financial service tests.
-- Tested transaction integrity and rollback behaviour.
-- Verified database migrations and data preservation.
-- Verified the application through manual testing.
+### 4. Category Management and Budget Allocation
+- Implemented category creation and customization, including names, icons and colours.
+- Added category editing, deactivation and reactivation.
+- Implemented budget allocation from Unallocated balance with explicit confirmation.
+- Added category balance tracking and carry-forward.
+- Implemented category deletion with balance handling and audit records.
+- Integrated real category balances and account activity into the dashboard.
+
+### 5. Testing and Verification
+- Created automated database, financial service and widget tests.
+- Verified database migrations, financial calculations and transaction integrity.
+- Tested rollback behaviour and data preservation.
+- Passed all **63 automated tests**.
+- Passed `flutter analyze`.
+- Completed manual application testing.
 
 ## Current Development
 
 The project is being developed in milestones.
 
-The next development phase focuses on **Category Management and Budget Allocation**, followed by the remaining financial workflows and application features.
+**Completed:** Application Foundation, Database and Financial Foundation, Category Management and Budget Allocation.
+
+**Next milestone:** Expense Management — implementing expense recording, validation and transaction history while maintaining financial data integrity.
+
+Further financial workflows and application features will be developed in subsequent milestones.
 
 ## Development Philosophy
 
