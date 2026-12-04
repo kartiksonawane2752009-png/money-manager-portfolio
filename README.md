@@ -58,21 +58,27 @@ The application is being developed with a focus on:
 - Implemented category deletion with balance handling and audit records.
 - Integrated real category balances and account activity into the dashboard.
 
-### 5. Testing and Verification
+### 5. Expense Management
+- Implemented expense recording from allocated active spending categories.
+- Added expense amount validation and insufficient-balance protection.
+- Introduced expense review and explicit confirmation before posting.
+- Integrated expense records into transaction history.
+- Connected expense transactions to dashboard balances and Recent Activity.
+- Preserved ledger-based financial integrity and immutable posted transactions.
+
+### 6. Testing and Verification
 - Created automated database, financial service and widget tests.
 - Verified database migrations, financial calculations and transaction integrity.
 - Tested rollback behaviour and data preservation.
-- Passed all **63 automated tests**.
-- Passed `flutter analyze`.
-- Completed manual application testing.
+- Passed all **74 automated tests**.
+- Passed `flutter analyze` with no issues.
+- Completed manual application testing of category management, allocation and expense workflows.
 
 ## Current Development
 
 The project is being developed in milestones.
 
-**Completed:** Application Foundation, Database and Financial Foundation, Category Management and Budget Allocation.
-
-**Next milestone:** Expense Management — implementing expense recording, validation and transaction history while maintaining financial data integrity.
+**Completed:** Application Foundation, Database and Financial Foundation, Category Management and Budget Allocation, and Expense Management.
 
 Further financial workflows and application features will be developed in subsequent milestones.
 
